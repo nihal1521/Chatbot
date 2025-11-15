@@ -1,0 +1,32 @@
+version: "3.1"
+intents:
+  - greet
+  - thanks
+  - recycling
+  - water_saving
+  - energy_use
+  - daily_tip
+  - goodbye
+
+responses:
+  utter_greet:
+    - text: "Hello! I'm EcoBot — I can give tips about recycling, saving water and energy. Ask me for a daily eco tip!"
+  utter_thanks:
+    - text: "You're welcome — glad to help!"
+  utter_recycling:
+    - text: "Recycle properly: rinse food containers, separate paper, plastic and glass, and check your local recycling guidelines. Want a specific tip?"
+  utter_water_saving:
+    - text: "Save water by fixing leaky taps, taking shorter showers, and using a bucket when washing your car. Would you like a daily water-saving tip?"
+  utter_energy_use:
+    - text: "Reduce energy use by switching to LED bulbs, unplugging idle devices, and using energy-efficient appliances. Want another suggestion?"
+  utter_goodbye:
+    - text: "Goodbye — keep making eco-friendly choices!"
+  utter_ask_tip_type:
+    - text: "Do you want a tip about recycling, water, energy, or a general daily eco tip?"
+
+actions:
+  - action_daily_tip
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

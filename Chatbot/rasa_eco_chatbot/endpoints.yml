@@ -1,0 +1,5 @@
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+# You can configure a tracker store or event broker here for production.
+# For Telegram, you'll need to use a public URL and set webhook accordingly.

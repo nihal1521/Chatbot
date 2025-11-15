@@ -1,0 +1,36 @@
+version: "3.1"
+rules:
+- rule: Respond to greetings
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Thanking
+  steps:
+  - intent: thanks
+  - action: utter_thanks
+
+- rule: Recycling intent
+  steps:
+  - intent: recycling
+  - action: utter_recycling
+
+- rule: Water saving intent
+  steps:
+  - intent: water_saving
+  - action: utter_water_saving
+
+- rule: Energy use intent
+  steps:
+  - intent: energy_use
+  - action: utter_energy_use
+
+- rule: Goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Provide daily eco tip
+  steps:
+  - intent: daily_tip
+  - action: action_daily_tip

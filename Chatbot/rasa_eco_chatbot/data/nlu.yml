@@ -1,0 +1,51 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+
+- intent: thanks
+  examples: |
+    - thanks
+    - thank you
+    - appreciate it
+
+- intent: recycling
+  examples: |
+    - how do I recycle plastic?
+    - what can I recycle?
+    - recycling tips
+    - where should I put glass bottles?
+    - are pizza boxes recyclable?
+
+- intent: water_saving
+  examples: |
+    - how can I save water?
+    - water saving tips
+    - reduce my water bill
+    - how to conserve water at home
+
+- intent: energy_use
+  examples: |
+    - how to save energy
+    - energy saving tips
+    - reduce electricity usage
+    - how to lower my energy bill
+
+- intent: daily_tip
+  examples: |
+    - give me a daily eco tip
+    - daily tip
+    - what's my eco tip for today?
+    - I want a tip
+    - surprise me with an eco tip
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
